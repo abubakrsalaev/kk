@@ -1,0 +1,10 @@
+{% for n in news %}
+    <h2>{{ n.title }}</h2>
+    <p>{{ n.context }}</p>
+
+    {% if n.image %}
+        <img src="{{ n.image.url }}" width="300">
+    {% endif %}
+
+    <hr>
+{% endfor %}
